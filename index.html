@@ -5,15 +5,22 @@
 <style>
 
 div {
-    position: absolute;
-    bottom: 40;
-    text-align: center;
+  position: relative;
+  text-align: center;
 }
-    
+
+div::after {
+  content: '';
+  display: block;
+  height: 50px;
+}
+
 footer {
-    position: fixed;
-    margin: auto;
-    text-align: center;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  text-align: center;
 }
 </style>
 
